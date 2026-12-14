@@ -120,7 +120,6 @@
 <h3 align="left">Portfolio:</h3>
 
 - 🌐 **Portfolio**: [Live website](https://subratadebata.github.io/) · [Subrata Kumar Debata — Staff Software Engineer](https://subratakumardebata.vercel.app/) · [Source code](https://github.com/subratadebata/subratadebata.github.io)
-- 🌐 **Timezone**: [Live app](https://timezone-one-lake.vercel.app) · [Source code](https://github.com/subratadebata/timezone)
 
 <h3 align="left">Contact:</h3>
 
